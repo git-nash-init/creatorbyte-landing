@@ -1,5 +1,6 @@
 import type { Metadata } from "next";
 import "./globals.css";
+import { TimeMachineScroll } from "../components/TimeMachineScroll";
 
 export const metadata: Metadata = {
   title: "Nexaro – Build Smarter Workflows with AI",
@@ -17,7 +18,10 @@ export default function RootLayout({
         <link rel="preconnect" href="https://fonts.googleapis.com" />
         <link rel="preconnect" href="https://fonts.gstatic.com" crossOrigin="anonymous" />
       </head>
-      <body>{children}</body>
+      <body>
+        <TimeMachineScroll />
+        {children}
+      </body>
     </html>
   );
 }
